@@ -206,7 +206,13 @@ export function PathfindingModule() {
             width={COLS * CELL_SIZE + 1}
             height={ROWS * CELL_SIZE + 1}
             className={styles.grid}
-            onMouseLeave={() => {}}
+            style={{ touchAction: 'none', maxWidth: '100%', height: 'auto' }}
+            viewBox={`0 0 ${COLS * CELL_SIZE + 1} ${ROWS * CELL_SIZE + 1}`}
+            onPointerMove={(e) => {
+              if (e.pointerType === 'mouse' || e.buttons !== 1) return
+              const t = document.elementFromPoint(e.clientX, e.clientY) as SVGElement | null
+              if (t?.dataset.r !== undefined) applyTool(Number(t.dataset.r), Number(t.dataset.c))
+            }}
           >
             {Array.from({ length: ROWS }, (_, r) =>
               Array.from({ length: COLS }, (_, c) => {
@@ -223,8 +229,10 @@ export function PathfindingModule() {
                       stroke={onPath ? '#f59e0b' : '#d1d5db'}
                       strokeWidth={onPath ? 2 : 0.5}
                       style={{ cursor: tool ? 'crosshair' : 'default' }}
-                      onMouseDown={() => applyTool(r, c)}
-                      onMouseEnter={(e) => { if (e.buttons === 1) applyTool(r, c) }}
+                      data-r={r}
+                      data-c={c}
+                      onPointerDown={(e) => { e.currentTarget.releasePointerCapture(e.pointerId); applyTool(r, c) }}
+                      onPointerEnter={(e) => { if (e.buttons === 1) applyTool(r, c) }}
                     />
                     {cell.type === 'start' && (
                       <text x={c * CELL_SIZE + CELL_SIZE / 2} y={r * CELL_SIZE + CELL_SIZE / 2 + 5}

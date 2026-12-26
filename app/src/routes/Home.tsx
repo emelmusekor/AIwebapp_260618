@@ -23,7 +23,6 @@ export function Home() {
     arr.push(m)
     mvpByDomain.set(m.domain, arr)
   }
-  const placeholders = modules.filter((m) => m.implementationLevel === 'placeholder')
   const totalMvp = modules.filter((m) => m.implementationLevel === 'mvp').length
 
   return (
@@ -35,7 +34,7 @@ export function Home() {
           오답과 한계를 분석하세요.
         </p>
         <div className={styles.heroBadges}>
-          <span>🌐 오프라인 작동</span>
+          <span>🌐 설치 없이 사용</span>
           <span>🧪 직접 실험</span>
           <span>📚 {totalMvp}개 모듈</span>
         </div>
@@ -63,22 +62,6 @@ export function Home() {
         )
       })}
 
-      {placeholders.length > 0 && (
-        <section className={styles.moduleSection}>
-          <div className={styles.sectionHeader}>
-            <h2 className={styles.sectionTitle}>
-              <span className={styles.sectionIcon}>🔧</span>
-              준비 중
-            </h2>
-            <p className={styles.sectionDesc}>이후 버전에서 추가될 모듈입니다.</p>
-          </div>
-          <div className={styles.grid}>
-            {placeholders.map((m) => (
-              <ModuleCard key={m.id} module={m} />
-            ))}
-          </div>
-        </section>
-      )}
     </div>
   )
 }

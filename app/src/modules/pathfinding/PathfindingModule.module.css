@@ -109,7 +109,7 @@
 }
 
 .hint {
-  font-size: 0.75rem;
+  font-size: 0.8rem;
   color: var(--color-text-muted);
   margin: 0.3rem 0 0;
 }
@@ -131,7 +131,7 @@
 }
 
 .stat span {
-  font-size: 0.72rem;
+  font-size: 0.8rem;
   color: var(--color-text-muted);
   text-transform: uppercase;
 }
@@ -159,7 +159,7 @@
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem;
-  font-size: 0.78rem;
+  font-size: 0.8rem;
   color: var(--color-text-muted);
 }
 

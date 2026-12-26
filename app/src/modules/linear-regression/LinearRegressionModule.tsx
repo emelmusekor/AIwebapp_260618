@@ -124,7 +124,7 @@ export function LinearRegressionModule() {
           <h3 className={styles.controlTitle}>다항식 차수</h3>
           <div className={styles.controlGroup}>
             <div className={styles.degreeRow}>
-              <input
+              <input aria-label="다항식 차수"
                 type="range" min={1} max={8} value={state.degree}
                 className={styles.slider}
                 onChange={(e) => handleDegreeChange(Number(e.target.value))}
@@ -279,7 +279,7 @@ export function LinearRegressionModule() {
 
             {/* 안내 문구 */}
             {state.points.length === 0 && (
-              <text x={50} y={52} textAnchor="middle" fontSize={4.5} fill="#9ca3af">
+              <text x={50} y={52} textAnchor="middle" fontSize={4.5} fill="#4b5563">
                 클릭해서 점을 추가하세요
               </text>
             )}

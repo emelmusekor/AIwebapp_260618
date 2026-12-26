@@ -99,7 +99,7 @@ export function SupervisedBoundaryModule() {
           <div className={styles.controlGroup}>
             <label className={styles.label}>K (이웃 수)</label>
             <div className={styles.sliderRow}>
-              <input
+              <input aria-label="이웃 수 K"
                 type="range" min={1} max={15} value={state.k}
                 className={styles.slider}
                 onChange={(e) => handleKChange(Number(e.target.value))}
@@ -183,7 +183,7 @@ export function SupervisedBoundaryModule() {
 
             {/* 데이터 없음 안내 */}
             {state.points.length === 0 && (
-              <text x={50} y={52} textAnchor="middle" fontSize={4.5} fill="#9ca3af">
+              <text x={50} y={52} textAnchor="middle" fontSize={4.5} fill="#4b5563">
                 클릭해서 점을 추가하세요
               </text>
             )}
@@ -196,7 +196,7 @@ export function SupervisedBoundaryModule() {
                 클래스 {CLASS_NAMES[l]}
               </span>
             ))}
-            <span className={styles.legendItem} style={{ opacity: 0.7 }}>배경 = KNN 예측 영역</span>
+            <span className={styles.legendItem}>배경 = KNN 예측 영역</span>
           </div>
         </div>
       </div>

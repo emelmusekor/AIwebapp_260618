@@ -162,7 +162,7 @@ export function PerceptronModule() {
           <div className={styles.controlGroup}>
             <label className={styles.label}>학습률 (α)</label>
             <div className={styles.sliderRow}>
-              <input
+              <input aria-label="학습률"
                 type="range" min={0.05} max={2} step={0.05}
                 value={state.learningRate}
                 className={styles.slider}
@@ -294,7 +294,7 @@ export function PerceptronModule() {
 
             {/* 안내 문구 */}
             {state.points.length === 0 && (
-              <text x={50} y={52} textAnchor="middle" fontSize={4.5} fill="#9ca3af">
+              <text x={50} y={52} textAnchor="middle" fontSize={4.5} fill="#4b5563">
                 클릭해서 데이터를 추가하세요
               </text>
             )}
@@ -307,8 +307,8 @@ export function PerceptronModule() {
               <svg viewBox="0 0 180 70" width={220} height={80} className={styles.lossCanvas}>
                 <line x1={0} y1={60} x2={180} y2={60} stroke="#d1d5db" strokeWidth={0.5} />
                 <polyline points={lossPoints} fill="none" stroke="#4361ee" strokeWidth={1.5} />
-                <text x={0} y={9} fontSize={6} fill="#9ca3af">{lossMax.toFixed(2)}</text>
-                <text x={0} y={65} fontSize={6} fill="#9ca3af">0</text>
+                <text x={0} y={9} fontSize={6} fill="#4b5563">{lossMax.toFixed(2)}</text>
+                <text x={0} y={65} fontSize={6} fill="#4b5563">0</text>
               </svg>
             </div>
           )}

@@ -184,7 +184,7 @@ export function GridworldModule() {
               <span>학습률 α</span>
               <span className={styles.labelValue}>{params.alpha.toFixed(2)}</span>
             </label>
-            <input type="range" min={0.01} max={1} step={0.01} value={params.alpha} className={styles.slider}
+            <input aria-label="학습률" type="range" min={0.01} max={1} step={0.01} value={params.alpha} className={styles.slider}
               onChange={(e) => updateParam('alpha', Number(e.target.value))} />
           </div>
 
@@ -193,7 +193,7 @@ export function GridworldModule() {
               <span>탐험률 ε</span>
               <span className={styles.labelValue}>{params.epsilon.toFixed(2)}</span>
             </label>
-            <input type="range" min={0} max={1} step={0.01} value={params.epsilon} className={styles.slider}
+            <input aria-label="탐험률" type="range" min={0} max={1} step={0.01} value={params.epsilon} className={styles.slider}
               onChange={(e) => updateParam('epsilon', Number(e.target.value))} />
           </div>
 
@@ -202,7 +202,7 @@ export function GridworldModule() {
               <span>할인율 γ</span>
               <span className={styles.labelValue}>{params.gamma.toFixed(2)}</span>
             </label>
-            <input type="range" min={0} max={0.99} step={0.01} value={params.gamma} className={styles.slider}
+            <input aria-label="할인율" type="range" min={0} max={0.99} step={0.01} value={params.gamma} className={styles.slider}
               onChange={(e) => updateParam('gamma', Number(e.target.value))} />
           </div>
 
@@ -227,7 +227,7 @@ export function GridworldModule() {
             <div className={styles.stat}><span>스텝</span><strong>{state.totalStep}</strong></div>
             <div className={styles.stat}>
               <span>보상</span>
-              <strong style={{ color: state.totalReward >= 0 ? '#10b981' : '#ef4444' }}>
+              <strong style={{ color: state.totalReward >= 0 ? '#047857' : '#b91c1c' }}>
                 {state.totalReward.toFixed(1)}
               </strong>
             </div>
@@ -319,8 +319,8 @@ export function GridworldModule() {
                   )
                 })}
                 {/* 축 레이블 */}
-                <text x={2} y={9} fontSize={7} fill="#9ca3af">+{histMax.toFixed(0)}</text>
-                <text x={2} y={histH + 18} fontSize={7} fill="#9ca3af">-{histMax.toFixed(0)}</text>
+                <text x={2} y={9} fontSize={7} fill="#4b5563">+{histMax.toFixed(0)}</text>
+                <text x={2} y={histH + 18} fontSize={7} fill="#4b5563">-{histMax.toFixed(0)}</text>
               </svg>
             </div>
           )}
@@ -331,7 +331,7 @@ export function GridworldModule() {
             <span className={styles.legendItem}>💥 함정(-5)</span>
             <span className={styles.legendItem}>🧱 벽</span>
             <span className={styles.legendItem}>🤖 에이전트</span>
-            <span className={styles.legendItem} style={{ opacity: 0.7 }}>↑↓←→ 최적정책 / 파란 음영 = Q값</span>
+            <span className={styles.legendItem}>↑↓←→ 최적정책 / 파란 음영 = Q값</span>
           </div>
         </div>
       </div>

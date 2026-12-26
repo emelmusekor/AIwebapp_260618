@@ -7,7 +7,6 @@ import { SupervisedBoundaryModule } from '@/modules/supervised-boundary/Supervis
 import { PerceptronModule } from '@/modules/perceptron/PerceptronModule'
 import { TokenAttentionModule } from '@/modules/token-attention/TokenAttentionModule'
 import { GridworldModule } from '@/modules/gridworld/GridworldModule'
-import { MnistNeuralModule } from '@/modules/mnist-neural/MnistNeuralModule'
 import styles from './ModulePage.module.css'
 
 const MODULE_COMPONENTS: Record<string, React.ComponentType> = {
@@ -18,7 +17,6 @@ const MODULE_COMPONENTS: Record<string, React.ComponentType> = {
   'perceptron': PerceptronModule,
   'token-attention': TokenAttentionModule,
   gridworld: GridworldModule,
-  'mnist-neural': MnistNeuralModule,
 }
 
 const DOMAIN_LABEL: Record<string, string> = {
@@ -51,10 +49,10 @@ export function ModulePage() {
         <div className={styles.moduleIcon}>{meta.icon}</div>
         <div className={styles.moduleInfo}>
           <div className={styles.moduleMeta}>
-            <span className={styles.domainTag} style={{ background: meta.color + '22', color: meta.color }}>
+            <span className={styles.domainTag} style={{ background: meta.color + '14', color: '#1a1a2e', border: `1px solid ${meta.color}` }}>
               {DOMAIN_LABEL[meta.domain] ?? meta.domain}
             </span>
-            <span className={styles.levelTag}>{meta.targetLevel}</span>
+            <span className={styles.levelTag}>{({ elementary: '초등', middle: '중등', high: '고등·대학', adult: '성인' })[meta.targetLevel]}</span>
           </div>
           <h1 className={styles.moduleTitle}>{meta.title}</h1>
           <p className={styles.moduleSubtitle}>{meta.subtitle}</p>

@@ -146,7 +146,7 @@ export function KMeansModule() {
           <div className={styles.controlGroup}>
             <label className={styles.label}>K (군집 수)</label>
             <div className={styles.sliderRow}>
-              <input
+              <input aria-label="군집 수 K"
                 type="range" min={2} max={8} value={k}
                 className={styles.slider}
                 onChange={(e) => handleKChange(Number(e.target.value))}
@@ -357,13 +357,13 @@ export function KMeansModule() {
                   })()}
 
                   {/* y 축 레이블 */}
-                  <text x={PL - 3} y={PT + 6} textAnchor="end" fontSize={6} fill="#9ca3af">
+                  <text x={PL - 3} y={PT + 6} textAnchor="end" fontSize={6} fill="#4b5563">
                     {maxInertia.toFixed(0)}
                   </text>
-                  <text x={PL - 3} y={H - PB} textAnchor="end" fontSize={6} fill="#9ca3af">0</text>
-                  <text x={2} y={H / 2} textAnchor="middle" fontSize={6} fill="#9ca3af"
+                  <text x={PL - 3} y={H - PB} textAnchor="end" fontSize={6} fill="#4b5563">0</text>
+                  <text x={2} y={H / 2} textAnchor="middle" fontSize={6} fill="#4b5563"
                     transform={`rotate(-90, 7, ${H / 2})`}>Inertia</text>
-                  <text x={W / 2 + PL / 2} y={H - 2} textAnchor="middle" fontSize={6} fill="#9ca3af">K</text>
+                  <text x={W / 2 + PL / 2} y={H - 2} textAnchor="middle" fontSize={6} fill="#4b5563">K</text>
                 </svg>
                 {elbowK > 0 && (
                   <p className={styles.elbowHint}>

@@ -36,7 +36,7 @@ export const modules: LearningModuleMeta[] = [
     conceptKeywords: ['회귀', 'MSE', 'R²', '과적합', '차수'],
     interactionType: 'drag',
     implementationLevel: 'mvp',
-    color: '#2a9d8f',
+    color: '#1d7068',
     icon: '📈',
   },
   {
@@ -62,7 +62,7 @@ export const modules: LearningModuleMeta[] = [
     conceptKeywords: ['분류', 'KNN', '결정경계', '라벨', '과적합'],
     interactionType: 'classify',
     implementationLevel: 'mvp',
-    color: '#f72585',
+    color: '#b3145c',
     icon: '📊',
   },
   {
@@ -75,7 +75,7 @@ export const modules: LearningModuleMeta[] = [
     conceptKeywords: ['퍼셉트론', '시그모이드', '경사하강', '결정경계', 'XOR'],
     interactionType: 'classify',
     implementationLevel: 'mvp',
-    color: '#e63946',
+    color: '#c01f2c',
     icon: '🧠',
   },
   {
@@ -88,7 +88,7 @@ export const modules: LearningModuleMeta[] = [
     conceptKeywords: ['토큰', '임베딩', 'attention', '가중치', 'Transformer'],
     interactionType: 'text',
     implementationLevel: 'mvp',
-    color: '#0096c7',
+    color: '#00708f',
     icon: '💬',
   },
   {
@@ -101,21 +101,8 @@ export const modules: LearningModuleMeta[] = [
     conceptKeywords: ['보상', 'Q-table', '정책', 'epsilon', '에이전트'],
     interactionType: 'grid',
     implementationLevel: 'mvp',
-    color: '#f77f00',
+    color: '#a85400',
     icon: '🤖',
-  },
-  {
-    id: 'mnist-neural',
-    title: '숫자 인식 신경망',
-    subtitle: 'CNN · MNIST · 준비 중',
-    domain: 'neural',
-    targetLevel: 'high',
-    coreQuestion: 'AI는 어떻게 손글씨를 읽을까?',
-    conceptKeywords: ['CNN', 'MNIST', '확률', 'confidence', '오답 분석'],
-    interactionType: 'draw',
-    implementationLevel: 'placeholder',
-    color: '#6c757d',
-    icon: '✏️',
   },
 ]
 

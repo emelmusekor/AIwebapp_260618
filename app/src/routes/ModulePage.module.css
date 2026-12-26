@@ -52,7 +52,7 @@
 }
 
 .domainTag {
-  font-size: 0.72rem;
+  font-size: 0.8rem;
   font-weight: 700;
   padding: 0.18rem 0.55rem;
   border-radius: 999px;
@@ -61,7 +61,7 @@
 }
 
 .levelTag {
-  font-size: 0.7rem;
+  font-size: 0.8rem;
   color: var(--color-text-muted);
   padding: 0.18rem 0.55rem;
   border-radius: 999px;
@@ -103,7 +103,7 @@
 }
 
 .navDirection {
-  font-size: 0.72rem;
+  font-size: 0.8rem;
   color: var(--color-text-muted);
   text-transform: uppercase;
   letter-spacing: 0.04em;

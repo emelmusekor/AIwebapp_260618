@@ -3,13 +3,13 @@
 }
 
 :root {
-  --color-primary: #4361ee;
-  --color-primary-dark: #3451d1;
+  --color-primary: #2f49c4;
+  --color-primary-dark: #263ca8;
   --color-primary-light: #eef0fd;
   --color-surface: #ffffff;
   --color-background: #f0f2f5;
   --color-text: #1a1a2e;
-  --color-text-muted: #6b7280;
+  --color-text-muted: #4b5563;
   --color-border: #e5e7eb;
   --color-success: #10b981;
   --color-warning: #f59e0b;
@@ -78,3 +78,11 @@ svg {
   display: flex;
   flex-direction: column;
 }
+
+/* 손가락으로 누르기 쉽게 */
+@media (pointer: coarse) {
+  button, select, input[type='text'] { min-height: 40px; }
+  input[type='range'] { min-height: 32px; }
+}
+:focus-visible { outline: 3px solid #2f49c4; outline-offset: 2px; }
+svg text { fill-opacity: 1; }

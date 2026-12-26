@@ -24,7 +24,7 @@ export function Layout() {
         <Outlet />
       </main>
       <footer className={styles.footer}>
-        <p>AI 개념 학습 웹앱 — 브라우저에서 직접 실험하세요. 인터넷 연결 없이 작동합니다.</p>
+        <p>AI 개념을 브라우저에서 직접 실험합니다.</p>
       </footer>
     </div>
   )
