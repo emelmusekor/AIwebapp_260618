@@ -5,14 +5,13 @@ import styles from './Home.module.css'
 const DOMAIN_GROUPS: Array<{
   domain: LearningModuleMeta['domain']
   label: string
-  icon: string
   desc: string
 }> = [
-  { domain: 'traditional-ai', label: '전통적 AI', icon: '🗺️', desc: '규칙 기반 탐색과 최적화 알고리즘' },
-  { domain: 'ml', label: '머신러닝', icon: '📈', desc: '데이터에서 패턴을 학습하는 알고리즘' },
-  { domain: 'neural', label: '신경망', icon: '🧠', desc: '뉴런을 모방한 계층형 학습 모델' },
-  { domain: 'llm', label: 'LLM / 언어모델', icon: '💬', desc: '텍스트를 이해하는 대형 언어 모델' },
-  { domain: 'rl', label: '강화학습', icon: '🤖', desc: '시행착오로 최적 행동을 학습' },
+  { domain: 'traditional-ai', label: '전통적 AI', desc: '규칙 기반 탐색과 최적화 알고리즘' },
+  { domain: 'ml', label: '머신러닝', desc: '데이터에서 패턴을 학습하는 알고리즘' },
+  { domain: 'neural', label: '신경망', desc: '뉴런을 모방한 계층형 학습 모델' },
+  { domain: 'llm', label: 'LLM / 언어모델', desc: '텍스트를 이해하는 대형 언어 모델' },
+  { domain: 'rl', label: '강화학습', desc: '시행착오로 최적 행동을 학습' },
 ]
 
 export function Home() {
@@ -34,20 +33,19 @@ export function Home() {
           오답과 한계를 분석하세요.
         </p>
         <div className={styles.heroBadges}>
-          <span>🌐 설치 없이 사용</span>
-          <span>🧪 직접 실험</span>
-          <span>📚 {totalMvp}개 모듈</span>
+          <span>설치 없이 사용</span>
+          <span>직접 실험</span>
+          <span>{totalMvp}개 모듈</span>
         </div>
       </section>
 
-      {DOMAIN_GROUPS.map(({ domain, label, icon, desc }) => {
+      {DOMAIN_GROUPS.map(({ domain, label, desc }) => {
         const group = mvpByDomain.get(domain)
         if (!group || group.length === 0) return null
         return (
           <section key={domain} className={styles.moduleSection}>
             <div className={styles.sectionHeader}>
               <h2 className={styles.sectionTitle}>
-                <span className={styles.sectionIcon}>{icon}</span>
                 {label}
                 <span className={styles.badge}>{group.length}개</span>
               </h2>
