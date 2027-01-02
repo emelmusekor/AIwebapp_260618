@@ -37,6 +37,8 @@
 body {
   margin: 0;
   background: var(--color-background);
+  word-break: keep-all;
+  overflow-wrap: break-word;
   -webkit-font-smoothing: antialiased;
 }
 
