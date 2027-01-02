@@ -6,7 +6,6 @@
 
 ## 먼저 읽을 문서
 
-- `docs/00_source_preservation/source_merged_raw.md`
 - `docs/02_planning/02_curriculum_strategy.md`
 - `docs/03_content_modules/00_module_index_20.md`
 

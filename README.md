@@ -14,7 +14,7 @@
 | `docs/04_design_ux/`, `docs/05_dev_specs/` | 화면 설계와 개발 명세 |
 | `docs/06_backlog_qa/` | 할 일과 완료 기준 |
 | `docs/07_link_research/` | 참고한 사이트와 확인한 날짜 |
-| `docs/00_source_preservation/`, `docs/01_agents/` | 기획의 바탕이 된 자료와 작업 에이전트 역할 |
+| `docs/01_agents/` | 작업 에이전트 역할 |
 | `CLAUDE.md` | AI 에이전트가 먼저 읽는 작업 규칙 |
 
 ## 고치기

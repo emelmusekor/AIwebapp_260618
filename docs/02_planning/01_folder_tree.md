@@ -69,14 +69,6 @@ Aiwebapp_260618/
 
 ```text
 Aiwebapp_260618/
-  00_source_preservation/
-    chat_original.md
-    source_merged_raw.md
-    머신러닝_알고리즘의_교육과정과_실습사이트.md
-    초등학생을_위한_인공지능_이해_사이트.md
-    일반_성인을_위한_인공지능_교육.md
-    전통적인_인공지능_이해_실습_사이트.md
-    신경망에서_딥러닝_에이전트_피지컬까지.md
   01_agents/
     agent1.md
     agent2.md
