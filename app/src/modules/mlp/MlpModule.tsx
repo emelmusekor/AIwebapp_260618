@@ -160,17 +160,17 @@ export function MlpModule() {
               <button key={r} className={lab.btn} aria-pressed={rate === r} onClick={() => setRate(r)}>{r}</button>
             ))}
           </div>
-          <div className={`${lab.row} ${styles.go}`}>
+        </section>
+
+        <section className={`${lab.panel} ${styles.field}`}>
+          <canvas ref={fieldRef} width={SIZE} height={SIZE} className={`${lab.canvas} ${styles.square}`} onPointerDown={addPoint} aria-label="점과 경계. 누르면 점이 생깁니다." />
+          <div className={`${lab.row}`}>
             <button className={`${lab.btn} ${lab.primary}`} onClick={() => setRunning(!running)} disabled={!data.length || (!running && epoch >= LIMIT)}>
               {running ? '멈추기' : '배우기 시작'}
             </button>
             <button className={lab.btn} onClick={() => train(1)} disabled={running || !data.length}>한 번만</button>
             <button className={lab.btn} onClick={() => { setRunning(false); setSeed(seed + 1); reset({ seed: seed + 1 }) }}>처음부터</button>
           </div>
-        </section>
-
-        <section className={`${lab.panel} ${styles.field}`}>
-          <canvas ref={fieldRef} width={SIZE} height={SIZE} className={`${lab.canvas} ${styles.square}`} onPointerDown={addPoint} aria-label="점과 경계. 누르면 점이 생깁니다." />
           <div className={lab.row}>
             <span className={lab.rowLabel}>점 찍기</span>
             <button className={lab.btn} aria-pressed={brush === 0} onClick={() => setBrush(0)}>파랑</button>

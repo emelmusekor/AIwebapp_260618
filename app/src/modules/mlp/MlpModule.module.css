@@ -2,7 +2,6 @@
 .controls .btn { padding: 0; }
 .controls button { padding: 0 10px !important; }
 .number { min-width: 2rem; text-align: center; font-size: 1.25rem; }
-.go { margin-top: 14px !important; }
 .field { width: 372px; }
 .square { aspect-ratio: 1; cursor: crosshair; }
 .side { flex: 1 1 280px; }

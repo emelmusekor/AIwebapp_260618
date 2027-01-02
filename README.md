@@ -1,6 +1,6 @@
 # AI 학습 실험실
 
-미로 탐색과 머신러닝 같은 AI 개념을 화면에서 직접 움직여 보는 실험 9개를 모은 웹앱입니다.
+미로 탐색과 머신러닝 같은 AI 개념을 화면에서 직접 움직여 보는 실험 10개를 모은 웹앱입니다.
 
 - 주소: https://emelmusekor.github.io/AIwebapp_260618/
 
@@ -10,6 +10,7 @@
 |---|---|
 | `module/digit-recognition` | 손으로 쓴 숫자를 알아보는 신경망(784-128-10) |
 | `module/small-network` | 은닉층과 학습률을 바꾸며 경계가 생기는 과정 보기 |
+| `module/image-filter` | 3×3 필터(합성곱)로 윤곽 찾기 |
 | `module/pathfinding` | 길 찾기(BFS, DFS, Dijkstra, A*) |
 | `module/linear-regression` | 회귀와 과적합 |
 | `module/kmeans` | K-Means 군집 |

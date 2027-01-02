@@ -34,6 +34,17 @@ export const modules: LearningModuleMeta[] = [
     implementationLevel: 'mvp',
   },
   {
+    id: 'image-filter',
+    title: '사진 필터 실험',
+    subtitle: '합성곱 · 3×3 필터',
+    domain: 'neural',
+    targetLevel: 'elementary',
+    coreQuestion: '숫자 9개로 어떻게 윤곽을 찾을까?',
+    conceptKeywords: ['필터', '합성곱', '윤곽선', 'CNN'],
+    interactionType: 'grid',
+    implementationLevel: 'mvp',
+  },
+  {
     id: 'pathfinding',
     title: '미로 탐색 AI',
     subtitle: 'BFS · DFS · Dijkstra · A*',

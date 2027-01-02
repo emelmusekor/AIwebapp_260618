@@ -9,11 +9,13 @@ import { TokenAttentionModule } from '@/modules/token-attention/TokenAttentionMo
 import { GridworldModule } from '@/modules/gridworld/GridworldModule'
 import { DigitModule } from '@/modules/digit/DigitModule'
 import { MlpModule } from '@/modules/mlp/MlpModule'
+import { FilterModule } from '@/modules/filter/FilterModule'
 import styles from './ModulePage.module.css'
 
 const MODULE_COMPONENTS: Record<string, React.ComponentType> = {
   'digit-recognition': DigitModule,
   'small-network': MlpModule,
+  'image-filter': FilterModule,
   pathfinding: PathfindingModule,
   'linear-regression': LinearRegressionModule,
   kmeans: KMeansModule,
