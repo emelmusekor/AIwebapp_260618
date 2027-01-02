@@ -6,9 +6,9 @@
 
 ## 먼저 읽을 문서
 
-- `04_design_ux/interaction_model.md`
-- `04_design_ux/screen_structure.md`
-- `03_content_modules/00_module_index_20.md`
+- `docs/04_design_ux/interaction_model.md`
+- `docs/04_design_ux/screen_structure.md`
+- `docs/03_content_modules/00_module_index_20.md`
 
 ## 책임
 

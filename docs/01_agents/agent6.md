@@ -6,9 +6,9 @@
 
 ## 먼저 읽을 문서
 
-- `06_backlog_qa/acceptance_criteria.md`
-- `06_backlog_qa/qa_checklist.md`
-- `07_link_research/verified_links.md`
+- `docs/06_backlog_qa/acceptance_criteria.md`
+- `docs/06_backlog_qa/qa_checklist.md`
+- `docs/07_link_research/verified_links.md`
 - `README.md`
 
 ## 책임

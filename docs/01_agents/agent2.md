@@ -6,9 +6,9 @@
 
 ## 먼저 읽을 문서
 
-- `00_source_preservation/source_merged_raw.md`
-- `02_planning/02_curriculum_strategy.md`
-- `03_content_modules/00_module_index_20.md`
+- `docs/00_source_preservation/source_merged_raw.md`
+- `docs/02_planning/02_curriculum_strategy.md`
+- `docs/03_content_modules/00_module_index_20.md`
 
 ## 책임
 
@@ -37,7 +37,7 @@
 ## 작업 프롬프트 예시
 
 ```text
-너는 Agent 2다. 03_content_modules의 각 모듈을 읽고 초등용, 중등용, 고등 이상용 설명 문구를 작성하라. 각 설명에는 학습 질문, 조작 활동, 오답 관찰, 실제 적용 예시를 포함하라.
+너는 Agent 2다. docs/03_content_modules의 각 모듈을 읽고 초등용, 중등용, 고등 이상용 설명 문구를 작성하라. 각 설명에는 학습 질문, 조작 활동, 오답 관찰, 실제 적용 예시를 포함하라.
 ```
 
 ## 완료 기준

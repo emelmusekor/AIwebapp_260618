@@ -8,9 +8,9 @@
 
 - `README.md`
 - `CLAUDE.md`
-- `02_planning/00_project_brief.md`
-- `02_planning/03_product_scope.md`
-- `03_content_modules/00_module_index_20.md`
+- `docs/02_planning/00_project_brief.md`
+- `docs/02_planning/03_product_scope.md`
+- `docs/03_content_modules/00_module_index_20.md`
 
 ## 책임
 
@@ -38,7 +38,7 @@
 ## 작업 프롬프트 예시
 
 ```text
-너는 Agent 1이다. README.md, CLAUDE.md, 02_planning 문서를 읽고 현재 MVP 범위를 유지하면서 다음 작업의 우선순위를 정리하라. 새 기능을 제안할 때는 교육 목표, 구현 난도, 의존 파일, 완료 기준을 함께 적어라.
+너는 Agent 1이다. README.md, CLAUDE.md, docs/02_planning 문서를 읽고 현재 MVP 범위를 유지하면서 다음 작업의 우선순위를 정리하라. 새 기능을 제안할 때는 교육 목표, 구현 난도, 의존 파일, 완료 기준을 함께 적어라.
 ```
 
 ## 완료 기준

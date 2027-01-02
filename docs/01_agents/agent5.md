@@ -6,9 +6,9 @@
 
 ## 먼저 읽을 문서
 
-- `03_content_modules/06_traditional_ai.md`
-- `03_content_modules/07_agentic_physical_ai.md`
-- `05_dev_specs/simulation_architecture.md`
+- `docs/03_content_modules/06_traditional_ai.md`
+- `docs/03_content_modules/07_agentic_physical_ai.md`
+- `docs/05_dev_specs/simulation_architecture.md`
 
 ## 책임
 

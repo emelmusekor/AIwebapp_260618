@@ -17,8 +17,8 @@ AI 교육용 웹앱을 만든다. 목표는 단순 AI 도구 체험이 아니라
 ## 절대 조건
 
 - 인터넷 접속이 없다고 가정한다.
-- 외부 사이트 링크는 `07_link_research/verified_links.md`를 기준으로만 사용한다.
-- 원천자료는 `00_source_preservation`에 보존되어 있다. 내용을 임의로 생략했다고 판단되면 먼저 이 폴더를 확인한다.
+- 외부 사이트 링크는 `docs/07_link_research/verified_links.md`를 기준으로만 사용한다.
+- 원천자료는 `docs/00_source_preservation`에 보존되어 있다. 내용을 임의로 생략했다고 판단되면 먼저 이 폴더를 확인한다.
 - 기능을 만들 때 설명용 UI와 학습용 질문을 함께 만든다.
 - 단순 “AI 체험 링크 모음”으로 만들지 않는다.
 - 초등 학습자도 이해할 수 있게 하되, 개념 정확성을 희생하지 않는다.
@@ -64,7 +64,7 @@ Aiwebapp_260618/
   scripts/
 ```
 
-상세 구조는 `02_planning/01_folder_tree.md`를 따른다.
+상세 구조는 `docs/02_planning/01_folder_tree.md`를 따른다.
 
 ## 6개 에이전트 역할
 
@@ -75,7 +75,7 @@ Aiwebapp_260618/
 - Agent 5: 전통적 AI·에이전트·피지컬 AI 구현
 - Agent 6: QA·문서·통합 관리
 
-각 에이전트의 상세 지시는 `01_agents/agent1.md`부터 `agent6.md`까지를 따른다.
+각 에이전트의 상세 지시는 `docs/01_agents/agent1.md`부터 `agent6.md`까지를 따른다.
 
 ## 작업 방식
 
@@ -102,7 +102,7 @@ Aiwebapp_260618/
 | 외부 사이트가 동적 페이지라 크롤링 어려움 | 스크린샷 또는 설명 문서 기반 대체 UI |
 | 모델 파일 다운로드 필요 | `public/models`에 사전 배치된 파일만 사용 |
 | API 키 필요 | MVP에서는 사용 금지 |
-| 외부 교육자료 참조 필요 | `07_link_research/verified_links.md`에 기록된 URL만 문서 링크로 제공 |
+| 외부 교육자료 참조 필요 | `docs/07_link_research/verified_links.md`에 기록된 URL만 문서 링크로 제공 |
 
 ## 콘텐츠 톤
 

@@ -6,11 +6,11 @@
 
 ## 먼저 읽을 문서
 
-- `05_dev_specs/simulation_architecture.md`
-- `03_content_modules/01_supervised_learning.md`
-- `03_content_modules/02_unsupervised_learning.md`
-- `03_content_modules/04_neural_networks_cnn.md`
-- `03_content_modules/05_llm_generative_ai.md`
+- `docs/05_dev_specs/simulation_architecture.md`
+- `docs/03_content_modules/01_supervised_learning.md`
+- `docs/03_content_modules/02_unsupervised_learning.md`
+- `docs/03_content_modules/04_neural_networks_cnn.md`
+- `docs/03_content_modules/05_llm_generative_ai.md`
 
 ## 책임
 

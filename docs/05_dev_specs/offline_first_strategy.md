@@ -10,7 +10,7 @@ VS Code 에이전트 또는 일부 개발 환경은 인터넷 접속이 안 될 
 2. 핵심 학습 기능은 자체 구현한다.
 3. 모델 파일은 사전에 `public/models`에 배치한다.
 4. 외부 API 키가 필요한 기능은 MVP에서 제외한다.
-5. 링크는 `07_link_research/verified_links.md`에 접속 확인 결과를 기록한다.
+5. 링크는 `docs/07_link_research/verified_links.md`에 접속 확인 결과를 기록한다.
 
 ## 대체 방식
 
