@@ -10,6 +10,7 @@ import { GridworldModule } from '@/modules/gridworld/GridworldModule'
 import { DigitModule } from '@/modules/digit/DigitModule'
 import { MlpModule } from '@/modules/mlp/MlpModule'
 import { FilterModule } from '@/modules/filter/FilterModule'
+import { TicTacToeModule } from '@/modules/tictactoe/TicTacToeModule'
 import styles from './ModulePage.module.css'
 
 const MODULE_COMPONENTS: Record<string, React.ComponentType> = {
@@ -17,6 +18,7 @@ const MODULE_COMPONENTS: Record<string, React.ComponentType> = {
   'small-network': MlpModule,
   'image-filter': FilterModule,
   pathfinding: PathfindingModule,
+  'tic-tac-toe': TicTacToeModule,
   'linear-regression': LinearRegressionModule,
   kmeans: KMeansModule,
   'supervised-boundary': SupervisedBoundaryModule,

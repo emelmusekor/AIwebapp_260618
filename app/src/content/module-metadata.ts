@@ -56,6 +56,17 @@ export const modules: LearningModuleMeta[] = [
     implementationLevel: 'mvp',
   },
   {
+    id: 'tic-tac-toe',
+    title: '틱택토 내다보기',
+    subtitle: '규칙 기반 AI · minimax',
+    domain: 'traditional-ai',
+    targetLevel: 'elementary',
+    coreQuestion: 'AI는 몇 수 앞을 보고 둘까?',
+    conceptKeywords: ['규칙 기반', '탐색', 'minimax', '깊이'],
+    interactionType: 'grid',
+    implementationLevel: 'mvp',
+  },
+  {
     id: 'linear-regression',
     title: '선형 회귀',
     subtitle: '다항식 회귀 · 과적합 · MSE',
