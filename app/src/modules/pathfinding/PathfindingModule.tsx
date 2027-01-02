@@ -146,7 +146,7 @@ export function PathfindingModule() {
               ))}
             </div>
             {algorithm === 'dijkstra' && (
-              <p className={styles.hint}>💡 Dijkstra는 지형 비용을 고려합니다. 산(2)/늪(5) 지형을 그려보세요!</p>
+              <p className={styles.hint}>Dijkstra는 지형 비용을 고려합니다. 산(2)/늪(5) 지형을 그려보세요!</p>
             )}
           </div>
 
@@ -154,10 +154,10 @@ export function PathfindingModule() {
           <div className={styles.controlGroup}>
             <div className={styles.toolButtons}>
               {([
-                { key: 'wall' as DrawTool, label: '🧱 벽', title: '이동 불가' },
-                { key: 'weight2' as DrawTool, label: '⛰ 산(2)', title: '이동 비용 2' },
-                { key: 'weight5' as DrawTool, label: '🌿 늪(5)', title: '이동 비용 5' },
-                { key: 'erase' as DrawTool, label: '🧹 지우기', title: '보통 지형으로' },
+                { key: 'wall' as DrawTool, label: '벽', title: '이동 불가' },
+                { key: 'weight2' as DrawTool, label: '산(2)', title: '이동 비용 2' },
+                { key: 'weight5' as DrawTool, label: '늪(5)', title: '이동 비용 5' },
+                { key: 'erase' as DrawTool, label: '지우기', title: '보통 지형으로' },
               ]).map(({ key, label, title }) => (
                 <button
                   key={key}
@@ -176,17 +176,17 @@ export function PathfindingModule() {
           <div className={styles.controlGroup}>
             <div className={styles.runButtons}>
               <button className={styles.btn} onClick={step} disabled={state.done || isRunning}>
-                ▶ 한 스텝
+                한 스텝
               </button>
               <button
                 className={`${styles.btn} ${isRunning ? styles.active : ''}`}
                 onClick={handleToggleAuto}
                 disabled={state.done}
               >
-                {isRunning ? '⏸ 일시정지' : '⏩ 자동 실행'}
+                {isRunning ? '일시정지' : '자동 실행'}
               </button>
               <button className={`${styles.btn} ${styles.resetBtn}`} onClick={() => reset(algorithm)}>
-                ↺ 초기화
+                초기화
               </button>
             </div>
           </div>
@@ -289,7 +289,7 @@ export function PathfindingModule() {
       <ExperimentQuestion
         questions={[
           {
-            text: '⛰ 산(2) 지형을 경로 중간에 배치하고 BFS vs Dijkstra를 비교해보세요. 경로가 달라지나요?',
+            text: '산(2) 지형을 경로 중간에 배치하고 BFS vs Dijkstra를 비교해보세요. 경로가 달라지나요?',
             hint: 'BFS는 칸 수만 세고, Dijkstra는 지형 비용을 더해서 더 긴 우회로가 실제로 더 저렴할 수 있습니다.',
           },
           {

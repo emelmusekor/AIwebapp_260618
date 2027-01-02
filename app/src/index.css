@@ -3,32 +3,24 @@
 }
 
 :root {
-  --color-primary: #2f49c4;
-  --color-primary-dark: #263ca8;
-  --color-primary-light: #eef0fd;
+  --color-primary: #2349c9;
+  --color-primary-dark: #1a3796;
+  --color-primary-light: #e8edfb;
   --color-surface: #ffffff;
-  --color-background: #f0f2f5;
-  --color-text: #1a1a2e;
-  --color-text-muted: #4b5563;
-  --color-border: #e5e7eb;
+  --color-background: #edf0f4;
+  --color-text: #15213b;
+  --color-text-muted: #4a556b;
+  --color-border: #d5dae3;
   --color-success: #10b981;
   --color-warning: #f59e0b;
   --color-error: #ef4444;
 
-  --domain-traditional-ai: #4361ee;
-  --domain-ml: #7209b7;
-  --domain-neural: #10b981;
-  --domain-llm: #0096c7;
-  --domain-rl: #f77f00;
 
   --radius-sm: 6px;
   --radius-md: 10px;
   --radius-lg: 16px;
-  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
-  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.10);
-  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.12);
 
-  font-family: 'Noto Sans KR', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  font-family: 'Pretendard', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', system-ui, -apple-system, sans-serif;
   font-size: 16px;
   line-height: 1.6;
   color: var(--color-text);
@@ -57,6 +49,7 @@ p:last-child {
 }
 
 button {
+  color: inherit;
   cursor: pointer;
   font-family: inherit;
   border: none;
@@ -83,8 +76,8 @@ svg {
 
 /* 손가락으로 누르기 쉽게 */
 @media (pointer: coarse) {
-  button, select, input[type='text'] { min-height: 40px; }
-  input[type='range'] { min-height: 32px; }
+  button, select, input[type='text'] { min-height: 44px; }
+  input[type='range'] { min-height: 44px; }
 }
-:focus-visible { outline: 3px solid #2f49c4; outline-offset: 2px; }
+:focus-visible { outline: 3px solid #2349c9; outline-offset: 2px; }
 svg text { fill-opacity: 1; }

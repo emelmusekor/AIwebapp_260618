@@ -8,8 +8,6 @@ export interface LearningModuleMeta {
   conceptKeywords: string[]
   interactionType: 'grid' | 'draw' | 'classify' | 'drag' | 'text'
   implementationLevel: 'mvp' | 'placeholder'
-  color: string
-  icon: string
 }
 
 export const modules: LearningModuleMeta[] = [
@@ -23,8 +21,6 @@ export const modules: LearningModuleMeta[] = [
     conceptKeywords: ['BFS', 'DFS', 'A*', '휴리스틱', '최단경로'],
     interactionType: 'grid',
     implementationLevel: 'mvp',
-    color: '#4361ee',
-    icon: '🗺️',
   },
   {
     id: 'linear-regression',
@@ -36,8 +32,6 @@ export const modules: LearningModuleMeta[] = [
     conceptKeywords: ['회귀', 'MSE', 'R²', '과적합', '차수'],
     interactionType: 'drag',
     implementationLevel: 'mvp',
-    color: '#1d7068',
-    icon: '📈',
   },
   {
     id: 'kmeans',
@@ -49,8 +43,6 @@ export const modules: LearningModuleMeta[] = [
     conceptKeywords: ['군집', '거리', '중심점', 'K값', 'Inertia'],
     interactionType: 'drag',
     implementationLevel: 'mvp',
-    color: '#7209b7',
-    icon: '🔵',
   },
   {
     id: 'supervised-boundary',
@@ -62,8 +54,6 @@ export const modules: LearningModuleMeta[] = [
     conceptKeywords: ['분류', 'KNN', '결정경계', '라벨', '과적합'],
     interactionType: 'classify',
     implementationLevel: 'mvp',
-    color: '#b3145c',
-    icon: '📊',
   },
   {
     id: 'perceptron',
@@ -75,8 +65,6 @@ export const modules: LearningModuleMeta[] = [
     conceptKeywords: ['퍼셉트론', '시그모이드', '경사하강', '결정경계', 'XOR'],
     interactionType: 'classify',
     implementationLevel: 'mvp',
-    color: '#c01f2c',
-    icon: '🧠',
   },
   {
     id: 'token-attention',
@@ -88,8 +76,6 @@ export const modules: LearningModuleMeta[] = [
     conceptKeywords: ['토큰', '임베딩', 'attention', '가중치', 'Transformer'],
     interactionType: 'text',
     implementationLevel: 'mvp',
-    color: '#00708f',
-    icon: '💬',
   },
   {
     id: 'gridworld',
@@ -101,8 +87,6 @@ export const modules: LearningModuleMeta[] = [
     conceptKeywords: ['보상', 'Q-table', '정책', 'epsilon', '에이전트'],
     interactionType: 'grid',
     implementationLevel: 'mvp',
-    color: '#a85400',
-    icon: '🤖',
   },
 ]
 

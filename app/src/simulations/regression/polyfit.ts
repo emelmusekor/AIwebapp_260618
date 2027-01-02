@@ -119,7 +119,7 @@ function refit(points: RegressionPoint[], degree: number): RegressionState {
     mse, r2,
     explanation: effectiveDegree < degree
       ? `차수 ${degree} 요청 → 점 수(${points.length})가 부족해 차수 ${effectiveDegree}로 피팅. MSE: ${mse.toFixed(2)}, R²: ${r2.toFixed(3)}`
-      : `차수 ${degree} 다항식 피팅. MSE: ${mse.toFixed(2)}, R²: ${r2.toFixed(3)}. ${degree >= 4 ? '⚠️ 고차 다항식은 과적합 위험이 있습니다!' : ''}`,
+      : `차수 ${degree} 다항식 피팅. MSE: ${mse.toFixed(2)}, R²: ${r2.toFixed(3)}. ${degree >= 4 ? '고차 다항식은 과적합 위험이 있습니다!' : ''}`,
   }
 }
 

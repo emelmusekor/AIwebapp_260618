@@ -8,17 +8,15 @@ interface Question {
 
 interface ExperimentQuestionProps {
   questions: Question[]
+  title?: string
 }
 
-export function ExperimentQuestion({ questions }: ExperimentQuestionProps) {
+export function ExperimentQuestion({ questions, title = '해 볼 과제' }: ExperimentQuestionProps) {
   const [openHint, setOpenHint] = useState<number | null>(null)
 
   return (
     <section className={styles.section}>
-      <h3 className={styles.heading}>
-        <span>💡</span>
-        실험 질문
-      </h3>
+      <h2 className={styles.heading}>{title}</h2>
       <ol className={styles.list}>
         {questions.map((q, i) => (
           <li key={i} className={styles.item}>
@@ -28,7 +26,7 @@ export function ExperimentQuestion({ questions }: ExperimentQuestionProps) {
                 className={styles.hintToggle}
                 onClick={() => setOpenHint(openHint === i ? null : i)}
               >
-                {openHint === i ? '힌트 닫기 ▲' : '힌트 보기 ▼'}
+                {openHint === i ? '힌트 닫기' : '힌트 보기'}
               </button>
             )}
             {q.hint && openHint === i && (

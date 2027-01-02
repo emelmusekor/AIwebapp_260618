@@ -8,13 +8,9 @@ interface SimulationPanelProps {
 
 export function SimulationPanel({ explanation, step, extra }: SimulationPanelProps) {
   return (
-    <section className={styles.panel}>
-      <h3 className={styles.heading}>
-        <span className={styles.icon}>📍</span>
-        현재 상태
-        {step !== undefined && <span className={styles.step}>step {step}</span>}
-      </h3>
+    <section className={styles.panel} aria-live="polite">
       <p className={styles.explanation}>{explanation}</p>
+      {step !== undefined && <span className={styles.step}>{step}번째 걸음</span>}
       {extra && <div className={styles.extra}>{extra}</div>}
     </section>
   )

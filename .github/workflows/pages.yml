@@ -30,8 +30,17 @@ jobs:
         working-directory: ./app
         run: npm run build
 
+      - name: Test simulations
+        working-directory: ./app
+        run: npm test --if-present
+
       - name: SPA fallback for subpath reload
-        run: cp ./app/dist/index.html ./app/dist/404.html
+        run: |
+          cp ./app/dist/index.html ./app/dist/404.html
+          for id in $(grep -oP "^\s+id: '\K[^']+" ./app/src/content/module-metadata.ts); do
+            mkdir -p "./app/dist/module/$id"
+            cp ./app/dist/index.html "./app/dist/module/$id/index.html"
+          done
 
       - name: Upload built files
         uses: actions/upload-pages-artifact@v3

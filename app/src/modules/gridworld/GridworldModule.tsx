@@ -52,7 +52,7 @@ const DEFAULT_PARAMS: GridWorldParams = {
   gamma: 0.9, epsilon: 0.2, alpha: 0.3,
 }
 
-const CELL_EMOJI: Record<CellKind, string> = { empty: '', wall: '🧱', goal: '🏆', trap: '💥', start: '🏁' }
+const CELL_EMOJI: Record<CellKind, string> = { empty: '', wall: '', goal: '목표', trap: '함정', start: '출발' }
 const CELL_BG: Record<CellKind, string> = {
   empty: '#f9fafb', wall: '#374151', goal: '#d1fae5', trap: '#fee2e2', start: '#dbeafe',
 }
@@ -208,18 +208,18 @@ export function GridworldModule() {
 
           <h3 className={styles.controlTitle} style={{ marginTop: '0.75rem' }}>실행</h3>
           <div className={styles.runButtons}>
-            <button className={styles.btn} onClick={handleStep} disabled={state.done || isRunning}>▶ 한 스텝</button>
-            <button className={styles.btn} onClick={handleEpisode} disabled={isRunning}>⏩ 에피소드 1회</button>
+            <button className={styles.btn} onClick={handleStep} disabled={state.done || isRunning}>한 스텝</button>
+            <button className={styles.btn} onClick={handleEpisode} disabled={isRunning}>에피소드 1회</button>
             <button
               className={`${styles.btn} ${isRunning ? styles.activeBtn : ''}`}
               onClick={handleToggleAuto}
             >
-              {isRunning ? '⏸ 정지' : '⏭ 자동 (100회)'}
+              {isRunning ? '정지' : '자동 (100회)'}
             </button>
             {state.done && !isRunning && (
-              <button className={styles.btn} onClick={handleNextEpisode}>↺ 다음 에피소드</button>
+              <button className={styles.btn} onClick={handleNextEpisode}>다음 에피소드</button>
             )}
-            <button className={`${styles.btn} ${styles.resetBtn}`} onClick={handleReset}>↺ 전체 초기화</button>
+            <button className={`${styles.btn} ${styles.resetBtn}`} onClick={handleReset}>전체 초기화</button>
           </div>
 
           <div className={styles.stats}>
@@ -272,7 +272,7 @@ export function GridworldModule() {
                     {/* 에이전트 */}
                     {isAgent && (
                       <text x={c * CELL + CELL / 2} y={r * CELL + CELL / 2 + 7}
-                        textAnchor="middle" fontSize={20}>🤖</text>
+                        textAnchor="middle" fontSize={20}>●</text>
                     )}
                     {/* 최적 행동 화살표 */}
                     {best && !isAgent && kind === 'empty' && (
@@ -326,11 +326,11 @@ export function GridworldModule() {
           )}
 
           <div className={styles.legend}>
-            <span className={styles.legendItem}>🏁 시작</span>
-            <span className={styles.legendItem}>🏆 목표(+10)</span>
-            <span className={styles.legendItem}>💥 함정(-5)</span>
-            <span className={styles.legendItem}>🧱 벽</span>
-            <span className={styles.legendItem}>🤖 에이전트</span>
+            <span className={styles.legendItem}>시작</span>
+            <span className={styles.legendItem}>목표(+10)</span>
+            <span className={styles.legendItem}>함정(-5)</span>
+            <span className={styles.legendItem}>벽</span>
+            <span className={styles.legendItem}>에이전트</span>
             <span className={styles.legendItem}>↑↓←→ 최적정책 / 파란 음영 = Q값</span>
           </div>
         </div>

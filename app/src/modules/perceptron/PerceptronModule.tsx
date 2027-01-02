@@ -58,7 +58,7 @@ const PRESETS: { label: string; name: PresetName; hint: string }[] = [
 ]
 
 export function PerceptronModule() {
-  const [state, setState] = useState<PerceptronState>(() => initPerceptron(0.5))
+  const [state, setState] = useState<PerceptronState>(() => loadPreset('linear', 0.5))
   const [activeClass, setActiveClass] = useState<0 | 1>(0)
   const [isRunning, setIsRunning] = useState(false)
   const svgRef = useRef<SVGSVGElement>(null)
@@ -134,7 +134,7 @@ export function PerceptronModule() {
             <div className={styles.runButtons}>
               {PRESETS.map(({ label, name, hint }) => (
                 <button key={name} className={styles.btn} onClick={() => handlePreset(name)} title={hint}>
-                  🎲 {label}
+                  {label}
                 </button>
               ))}
             </div>
@@ -177,30 +177,30 @@ export function PerceptronModule() {
             <div className={styles.runButtons}>
               <button className={styles.btn} onClick={() => setState((p) => trainStep(p))}
                 disabled={state.points.length < 2 || isRunning}>
-                ▶ 한 스텝
+                한 스텝
               </button>
               <button className={styles.btn} onClick={() => setState((p) => trainNSteps(p, 10))}
                 disabled={state.points.length < 2 || isRunning}>
-                ▶▶ 10 스텝
+                10 스텝
               </button>
               <button
                 className={`${styles.btn} ${isRunning ? styles.active : ''}`}
                 onClick={handleToggleAuto}
                 disabled={state.points.length < 2}
               >
-                {isRunning ? '⏸ 일시정지' : '⏩ 자동 학습'}
+                {isRunning ? '일시정지' : '자동 학습'}
               </button>
               <button className={styles.btn} onClick={() => setState((p) => resetWeights(p))}
                 disabled={isRunning}>
-                🔄 가중치 초기화
+                가중치 초기화
               </button>
               <button className={`${styles.btn} ${styles.resetBtn}`} onClick={handleReset}>
-                ↺ 데이터 초기화
+                데이터 초기화
               </button>
               <button className={styles.btn}
                 onClick={() => setState((p) => removeLastPoint(p))}
                 disabled={state.points.length === 0 || isRunning}>
-                ↩ 마지막 점 삭제
+                마지막 점 삭제
               </button>
             </div>
           </div>

@@ -22,9 +22,9 @@ const PRESETS: { label: PresetKind; fn: () => Point[]; hint: string }[] = [
 ]
 
 export function KMeansModule() {
-  const [rawPoints, setRawPoints] = useState<Point[]>([])
+  const [rawPoints, setRawPoints] = useState<Point[]>(generatePresetPoints)
   const [k, setK] = useState(3)
-  const [kState, setKState] = useState<KMeansState | null>(null)
+  const [kState, setKState] = useState<KMeansState | null>(() => initKMeans({ k: 3, points: generatePresetPoints(), maxIterations: 100, seed: 42 }))
   const [isRunning, setIsRunning] = useState(false)
   const [seed, setSeed] = useState(42)
   const [elbowData, setElbowData] = useState<Array<{ k: number; inertia: number }> | null>(null)
@@ -135,7 +135,7 @@ export function KMeansModule() {
                   onClick={() => handlePreset(fn)}
                   title={hint}
                 >
-                  🎲 {label}
+                  {label}
                 </button>
               ))}
             </div>
@@ -160,23 +160,23 @@ export function KMeansModule() {
             <label className={styles.label}>실행</label>
             <div className={styles.runButtons}>
               <button className={styles.btn} onClick={() => startKMeans(rawPoints, k, seed)} disabled={rawPoints.length < k}>
-                ▶ 시작 / 재설정
+                시작 / 재설정
               </button>
               <button className={styles.btn} onClick={handleReseed} disabled={rawPoints.length < k} title="중심점 위치를 새로 랜덤 설정">
-                🎯 중심점 재설정
+                중심점 재설정
               </button>
               <button className={styles.btn} onClick={handleStep} disabled={!kState || kState.converged || isRunning}>
-                ▶ 한 스텝
+                한 스텝
               </button>
               <button
                 className={`${styles.btn} ${isRunning ? styles.active : ''}`}
                 onClick={handleToggleAuto}
                 disabled={!kState || kState.converged}
               >
-                {isRunning ? '⏸ 일시정지' : '⏩ 자동 실행'}
+                {isRunning ? '일시정지' : '자동 실행'}
               </button>
               <button className={`${styles.btn} ${styles.resetBtn}`} onClick={handleReset}>
-                ↺ 전체 초기화
+                전체 초기화
               </button>
               <button
                 className={styles.btn}
@@ -184,7 +184,7 @@ export function KMeansModule() {
                 disabled={rawPoints.length < 2}
                 title="K=1~8에 대해 Inertia를 계산해 최적 K를 찾는 방법"
               >
-                📉 Elbow 분석
+                Elbow 분석
               </button>
             </div>
           </div>
@@ -280,7 +280,7 @@ export function KMeansModule() {
             {/* 수렴 표시 */}
             {kState?.converged && (
               <text x={50} y={97} textAnchor="middle" fontSize={4} fill="#10b981" fontWeight="bold">
-                ✓ 수렴 완료
+                수렴 완료
               </text>
             )}
           </svg>
@@ -322,7 +322,7 @@ export function KMeansModule() {
 
             return (
               <div className={styles.elbowBox}>
-                <div className={styles.elbowTitle}>📉 Elbow Method — K별 Inertia</div>
+                <div className={styles.elbowTitle}>Elbow Method — K별 Inertia</div>
                 <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} className={styles.elbowChart}>
                   {/* 축 */}
                   <line x1={PL} y1={PT} x2={PL} y2={H - PB} stroke="#9ca3af" strokeWidth={0.7} />
@@ -367,7 +367,7 @@ export function KMeansModule() {
                 </svg>
                 {elbowK > 0 && (
                   <p className={styles.elbowHint}>
-                    🎯 권장 K = <strong>{elbowK}</strong> — 이 지점에서 Inertia 감소율이 가장 크게 꺾입니다.
+                    권장 K = <strong>{elbowK}</strong> — 이 지점에서 Inertia 감소율이 가장 크게 꺾입니다.
                   </p>
                 )}
               </div>

@@ -35,8 +35,8 @@ function hexFromIntensity(intensity: number, color: [number, number, number]): s
 }
 
 export function TokenAttentionModule() {
-  const [inputText, setInputText] = useState('')
-  const [state, setTokenState] = useState<TokenizerState | null>(null)
+  const [inputText, setInputText] = useState(PRESETS[1])
+  const [state, setTokenState] = useState<TokenizerState | null>(() => selectToken(tokenize(PRESETS[1]), 0))
   const [viewMode, setViewMode] = useState<'bar' | 'matrix'>('bar')
 
   const handleTokenize = (text = inputText) => {

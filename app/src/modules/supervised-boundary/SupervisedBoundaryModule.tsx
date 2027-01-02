@@ -22,7 +22,7 @@ const PRESETS: { label: string; name: PresetName; hint: string }[] = [
 ]
 
 export function SupervisedBoundaryModule() {
-  const [state, setState] = useState<SupervisedState>(() => initSupervised(3, RESOLUTION))
+  const [state, setState] = useState<SupervisedState>(() => loadPreset('three', 3, RESOLUTION))
   const [activeClass, setActiveClass] = useState<Label>(0)
   const svgRef = useRef<SVGSVGElement>(null)
 
@@ -67,7 +67,7 @@ export function SupervisedBoundaryModule() {
             <div className={styles.runButtons}>
               {PRESETS.map(({ label, name, hint }) => (
                 <button key={name} className={styles.btn} onClick={() => handlePreset(name)} title={hint}>
-                  📂 {label}
+                  {label}
                 </button>
               ))}
             </div>
@@ -112,10 +112,10 @@ export function SupervisedBoundaryModule() {
           <div className={styles.controlGroup}>
             <div className={styles.runButtons}>
               <button className={styles.btn} onClick={handleUndo} disabled={state.points.length === 0}>
-                ↩ 마지막 점 삭제
+                마지막 점 삭제
               </button>
               <button className={styles.btn} onClick={handleReset}>
-                ↺ 초기화
+                초기화
               </button>
             </div>
           </div>

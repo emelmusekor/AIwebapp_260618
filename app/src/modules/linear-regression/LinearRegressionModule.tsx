@@ -23,7 +23,7 @@ const toSvgY = (mathY: number) => 100 - mathY
 const toMathY = (svgY: number) => 100 - svgY
 
 export function LinearRegressionModule() {
-  const [state, setState] = useState<RegressionState>(() => initRegression(1))
+  const [state, setState] = useState<RegressionState>(() => generateLinearPoints().reduce((s, p) => addRegressionPoint(s, p.x, p.y), initRegression(1)))
   const [trainTestMode, setTrainTestMode] = useState(false)
   const [testIndices, setTestIndices] = useState<Set<number>>(new Set())
   const svgRef = useRef<SVGSVGElement>(null)
@@ -114,7 +114,7 @@ export function LinearRegressionModule() {
             <div className={styles.runButtons}>
               {PRESETS.map(({ label, fn, hint }) => (
                 <button key={label} className={styles.btn} onClick={() => handlePreset(fn)} title={hint}>
-                  📊 {label}
+                  {label}
                 </button>
               ))}
             </div>
@@ -135,7 +135,7 @@ export function LinearRegressionModule() {
               {state.degree === 1 ? '1차: 직선 (선형 회귀)' :
                state.degree === 2 ? '2차: 포물선 (이차 회귀)' :
                state.degree <= 4 ? `${state.degree}차: 곡선` :
-               `${state.degree}차: ⚠️ 과적합 위험!`}
+               `${state.degree}차: 과적합 위험!`}
             </p>
           </div>
 
@@ -148,13 +148,13 @@ export function LinearRegressionModule() {
                 disabled={state.points.length < 4}
                 title="데이터를 학습(70%)/테스트(30%)로 분리해 과적합을 관찰합니다"
               >
-                {trainTestMode ? '✅ Train/Test 모드' : '📊 Train/Test 분리'}
+                {trainTestMode ? 'Train/Test 모드' : 'Train/Test 분리'}
               </button>
               <button className={styles.btn} onClick={handleUndo} disabled={state.points.length === 0}>
-                ↩ 마지막 점 삭제
+                마지막 점 삭제
               </button>
               <button className={styles.btn} onClick={handleReset}>
-                ↺ 초기화
+                초기화
               </button>
             </div>
             {state.points.length < 4 && !trainTestMode && (
@@ -205,12 +205,12 @@ export function LinearRegressionModule() {
 
           {isOverfit && (
             <p className={styles.hint} style={{ color: '#ef4444', marginTop: '0.5rem' }}>
-              ⚠️ 과적합: 점 수({state.points.length})에 비해 차수({state.degree})가 너무 높습니다!
+              과적합: 점 수({state.points.length})에 비해 차수({state.degree})가 너무 높습니다!
             </p>
           )}
           {showOverfitWarning && (
             <p className={styles.hint} style={{ color: '#ef4444', marginTop: '0.5rem' }}>
-              ⚠️ 과적합 감지: 테스트 MSE({testMSE?.toFixed(1)})가 훈련 MSE({trainMSE?.toFixed(1)})보다 3배 이상 높습니다!
+              과적합 감지: 테스트 MSE({testMSE?.toFixed(1)})가 훈련 MSE({trainMSE?.toFixed(1)})보다 3배 이상 높습니다!
             </p>
           )}
         </aside>
@@ -319,7 +319,7 @@ export function LinearRegressionModule() {
         }
         extra={
           trainTestMode
-            ? showOverfitWarning ? '⚠️ 과적합: 테스트 오차가 훈련 오차보다 훨씬 큽니다!' : '테스트 오차를 줄이는 차수를 찾아보세요'
+            ? showOverfitWarning ? '과적합: 테스트 오차가 훈련 오차보다 훨씬 큽니다!' : '테스트 오차를 줄이는 차수를 찾아보세요'
             : state.r2 > 0 ? `R² = ${state.r2.toFixed(3)} (1.0이 완벽)` : undefined
         }
       />

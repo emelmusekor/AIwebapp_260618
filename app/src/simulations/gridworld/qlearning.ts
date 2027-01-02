@@ -48,7 +48,7 @@ export function initGridWorld(_params: GridWorldParams, layout: CellKind[][]): G
     totalStep: 0,
     totalReward: 0,
     done: false,
-    explanation: '에이전트(🤖)가 시작 위치에 있습니다. [한 스텝] 또는 [에피소드 실행]을 눌러 학습을 시작하세요.',
+    explanation: '에이전트가 시작 위치에 있습니다. [한 스텝] 또는 [에피소드 실행]을 눌러 학습을 시작하세요.',
   }
 }
 

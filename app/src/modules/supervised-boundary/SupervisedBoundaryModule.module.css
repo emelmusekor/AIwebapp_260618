@@ -20,10 +20,8 @@
 }
 
 .controlTitle {
-  font-size: 0.9rem;
+  font-size: 1rem;
   font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
   color: var(--color-text-muted);
   margin: 0 0 1rem;
 }
@@ -34,12 +32,10 @@
 
 .label {
   display: block;
-  font-size: 0.82rem;
+  font-size: 0.875rem;
   font-weight: 600;
   color: var(--color-text-muted);
   margin-bottom: 0.4rem;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
 }
 
 .classButtons {
@@ -52,7 +48,7 @@
   padding: 0.4rem 0.5rem;
   border: 2.5px solid transparent;
   border-radius: var(--radius-sm);
-  font-size: 0.85rem;
+  font-size: 0.875rem;
   font-weight: 700;
   cursor: pointer;
   transition: all 0.15s;
@@ -78,7 +74,7 @@
 }
 
 .sliderValue {
-  font-size: 0.95rem;
+  font-size: 1rem;
   font-weight: 700;
   color: var(--color-primary);
   min-width: 1.5rem;
@@ -96,7 +92,7 @@
   border: 1.5px solid var(--color-border);
   border-radius: var(--radius-sm);
   background: var(--color-background);
-  font-size: 0.85rem;
+  font-size: 0.875rem;
   font-weight: 500;
   transition: all 0.15s;
   text-align: left;
@@ -115,7 +111,7 @@
 }
 
 .hint {
-  font-size: 0.8rem;
+  font-size: 0.875rem;
   color: var(--color-text-muted);
   margin: 0.3rem 0 0;
 }
@@ -139,13 +135,12 @@
 }
 
 .stat span {
-  font-size: 0.8rem;
+  font-size: 0.875rem;
   color: var(--color-text-muted);
-  text-transform: uppercase;
 }
 
 .stat strong {
-  font-size: 0.9rem;
+  font-size: 1rem;
   color: var(--color-primary);
 }
 
@@ -170,7 +165,7 @@
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem;
-  font-size: 0.8rem;
+  font-size: 0.875rem;
   color: var(--color-text-muted);
 }
 

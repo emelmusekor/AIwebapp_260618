@@ -1,60 +1,20 @@
-.section {
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-md);
-  padding: 1rem 1.25rem;
-  margin: 1rem 0;
-}
-
-.heading {
-  font-size: 0.9rem;
-  font-weight: 700;
-  margin: 0 0 0.75rem;
-  display: flex;
-  align-items: center;
-  gap: 0.4rem;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-  color: var(--color-text-muted);
-}
-
-.list {
-  margin: 0;
-  padding-left: 1.4rem;
-  display: flex;
-  flex-direction: column;
-  gap: 0.75rem;
-}
-
-.item {
-  font-size: 0.92rem;
-}
-
-.questionText {
-  margin: 0;
-  font-weight: 500;
-  line-height: 1.55;
-}
-
+.section { margin: 1rem 0 0; padding: 1rem 0 0; border-top: 1px solid var(--color-border); }
+.heading { font-size: 1.125rem; margin: 0 0 0.5rem; }
+.list { margin: 0; padding-left: 1.4rem; display: flex; flex-direction: column; gap: 0.5rem; max-width: 52rem; }
+.item { font-size: 1rem; }
+.questionText { margin: 0; line-height: 1.6; }
 .hintToggle {
   background: none;
-  border: none;
   color: var(--color-primary);
-  font-size: 0.8rem;
-  padding: 2px 0;
-  cursor: pointer;
-  margin-top: 4px;
+  font-size: 0.875rem;
+  padding: 0;
+  min-height: 44px;
 }
-
-.hintToggle:hover {
-  text-decoration: underline;
-}
-
+.hintToggle:hover { text-decoration: underline; }
 .hint {
-  font-size: 0.85rem;
-  color: var(--color-text-muted);
+  font-size: 0.9375rem;
   background: var(--color-primary-light);
-  border-radius: var(--radius-sm);
+  border-radius: 6px;
   padding: 0.5rem 0.75rem;
-  margin: 0.4rem 0 0;
+  margin: 0 0 0.25rem;
 }
