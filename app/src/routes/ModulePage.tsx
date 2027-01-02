@@ -7,9 +7,13 @@ import { SupervisedBoundaryModule } from '@/modules/supervised-boundary/Supervis
 import { PerceptronModule } from '@/modules/perceptron/PerceptronModule'
 import { TokenAttentionModule } from '@/modules/token-attention/TokenAttentionModule'
 import { GridworldModule } from '@/modules/gridworld/GridworldModule'
+import { DigitModule } from '@/modules/digit/DigitModule'
+import { MlpModule } from '@/modules/mlp/MlpModule'
 import styles from './ModulePage.module.css'
 
 const MODULE_COMPONENTS: Record<string, React.ComponentType> = {
+  'digit-recognition': DigitModule,
+  'small-network': MlpModule,
   pathfinding: PathfindingModule,
   'linear-regression': LinearRegressionModule,
   kmeans: KMeansModule,

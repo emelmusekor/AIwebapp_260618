@@ -12,6 +12,28 @@ export interface LearningModuleMeta {
 
 export const modules: LearningModuleMeta[] = [
   {
+    id: 'digit-recognition',
+    title: '숫자 인식 신경망',
+    subtitle: 'MNIST · 다층 신경망',
+    domain: 'neural',
+    targetLevel: 'elementary',
+    coreQuestion: '내가 쓴 숫자를 AI는 어떻게 알아볼까?',
+    conceptKeywords: ['신경망', '확률', '전처리', '오답'],
+    interactionType: 'draw',
+    implementationLevel: 'mvp',
+  },
+  {
+    id: 'small-network',
+    title: '작은 신경망 실험',
+    subtitle: '은닉층 · 학습률 · 역전파',
+    domain: 'neural',
+    targetLevel: 'middle',
+    coreQuestion: '뉴런을 이으면 어떤 모양까지 나눌까?',
+    conceptKeywords: ['은닉층', '학습률', '손실', '역전파', '과적합'],
+    interactionType: 'classify',
+    implementationLevel: 'mvp',
+  },
+  {
     id: 'pathfinding',
     title: '미로 탐색 AI',
     subtitle: 'BFS · DFS · Dijkstra · A*',

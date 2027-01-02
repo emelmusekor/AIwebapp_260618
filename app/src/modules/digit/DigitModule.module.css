@@ -1,0 +1,53 @@
+.padPanel { width: 340px; }
+.pad {
+  border: 2px dashed #8b97ad;
+  border-radius: 6px;
+  cursor: crosshair;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.probPanel { flex: 1 1 220px; }
+.bars { list-style: none; margin: 0; padding: 0; }
+.bars li { display: grid; grid-template-columns: 1.2rem 1fr 3rem; gap: 8px; align-items: center; height: 35px; }
+.bars span { font-weight: 800; font-size: 1.125rem; }
+.bars i { display: block; height: 18px; background: #e8ecf2; }
+.bars b { display: block; height: 100%; background: #8b97ad; }
+.bars em { font-style: normal; font-size: 0.875rem; text-align: right; font-variant-numeric: tabular-nums; }
+.top span, .top em { color: var(--color-primary); font-weight: 800; }
+.bars .top b { background: var(--color-primary); }
+
+.seenPanel { width: 332px; }
+.views { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 10px; }
+.views figure { margin: 0; }
+.views figcaption { font-size: 0.8125rem; line-height: 1.4; margin-top: 4px; }
+.pixels { display: block; width: 100%; image-rendering: pixelated; border: 1px solid var(--color-border); }
+
+.hidden { display: grid; grid-template-columns: repeat(16, 1fr); gap: 2px; }
+.cell {
+  aspect-ratio: 1;
+  min-height: 0 !important;
+  padding: 0;
+  border: 1px solid var(--color-border) !important;
+}
+.chosen { outline: 2px solid var(--color-text); outline-offset: 1px; }
+
+.game { margin: 8px 0; }
+.game p { margin: 0; }
+.score { display: flex; align-items: center; gap: 12px; margin-top: 8px !important; font-weight: 700; }
+.tries { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.tries li { display: flex; flex-direction: column; align-items: center; width: 76px; font-size: 0.8125rem; border: 1px solid var(--color-border); padding: 4px; }
+.tries .wrong { border: 2px solid #d94f20; }
+.thumb { width: 56px; height: 56px; image-rendering: pixelated; }
+
+@media (max-width: 1000px) {
+  .padPanel { width: 332px; }
+  .seenPanel { width: 100%; }
+  .views { max-width: 420px; }
+  .hidden { max-width: 520px; }
+}
+
+@media (max-width: 640px) {
+  .padPanel, .probPanel { width: 100%; flex-basis: 100%; }
+  .bars li { height: 26px; }
+}

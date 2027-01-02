@@ -1,0 +1,30 @@
+/* 새 실험들이 함께 쓰는 모양 */
+.lab { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-start; }
+
+.panel {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  padding: 12px;
+}
+
+.panel h2 { font-size: 1rem; margin: 0 0 8px; }
+.note { font-size: 0.875rem; color: var(--color-text-muted); margin: 8px 0 0; line-height: 1.5; }
+.row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 8px; }
+.row:first-child { margin-top: 0; }
+.rowLabel { font-size: 0.9375rem; font-weight: 700; margin-right: 4px; }
+
+.btn {
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0 14px;
+  font-size: 1rem;
+  background: var(--color-surface);
+  border: 1px solid #8b97ad;
+  border-radius: 6px;
+}
+.btn:hover:not(:disabled) { border-color: var(--color-text); }
+.btn:disabled { opacity: 0.45; cursor: default; }
+.btn[aria-pressed='true'], .primary { background: var(--color-text); border-color: var(--color-text); color: #fff; }
+
+.canvas { display: block; width: 100%; height: auto; touch-action: none; }
